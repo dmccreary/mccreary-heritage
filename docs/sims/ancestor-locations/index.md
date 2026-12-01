@@ -108,7 +108,7 @@ Possible additions to this visualization:
 
 - [Ancestors of George Boal McCreary](../../content/02-family-history-and-genealogy/ancestors-of-george-boal-mccreary.md) - Source genealogical data
 - [Family History & Genealogy](../../content/02-family-history-and-genealogy/index.md) - Main genealogy section
-- [Geography & Settlement Patterns](../../content/03-geography-settlement-patterns/index.md) - Historical migration context
+- [Geography & Settlement Patterns](../../content/04-geography/index.md) - Historical migration context
 
 ---
 

@@ -26,8 +26,14 @@ mkdocs build
 # Run local development server on http://localhost:8000
 mkdocs serve
 
-# Deploy to GitHub Pages (does NOT commit code to git)
-mkdocs gh-deploy
+# This site deploys automatically via GitHub Actions on push to main,
+# building with Zensical (see .github/workflows/docs.yml). There is no
+# manual `mkdocs gh-deploy` step anymore.
+# To check the build with Zensical locally (faster, quick iteration):
+conda activate zensical
+zensical build -s
+# `mkdocs build --strict` (in the `mkdocs` conda env) remains the
+# authoritative check -- it catches nav/link breaks Zensical doesn't flag.
 ```
 
 ### Git Workflow

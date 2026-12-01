@@ -1232,7 +1232,7 @@ Test your knowledge of McCreary family history! This quiz covers Scottish, Irish
 
 To learn more about the topics covered in this quiz, visit:
 
-- **[FAQs](faqs.md)** - Detailed answers to all these questions
+- **[FAQs](faq.md)** - Detailed answers to all these questions
 - **[Timeline](content/03-timeline/index.md)** - Chronological history
 - **[Geography](content/04-geography/index.md)** - Interactive maps
 - **[Glossary](glossary.md)** - Definitions of historical terms

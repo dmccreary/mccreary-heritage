@@ -71,10 +71,12 @@ mkdocs serve
 Then visit `http://localhost:8000` in your browser.
 
 **Deploy to GitHub Pages**
-```sh
-mkdocs gh-deploy
-```
-Note: This deploys the site but does not commit source code changes. Remember to commit and push your changes separately.
+
+This site deploys automatically via GitHub Actions
+(`.github/workflows/docs.yml`) on every push to `main`, building with
+[Zensical](https://github.com/zensical/zensical) (the Rust-based successor
+to MkDocs from the Material for MkDocs team). There is no manual
+`mkdocs gh-deploy` step anymore — just commit and push.
 
 ## Project Structure
 

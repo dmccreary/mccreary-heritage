@@ -13,6 +13,9 @@ nav:
     - Table of Contents: content/index.md
     - Introduction: content/01-introduction/index.md
     - Family History and Genealogy: content/02-family-history-and-genealogy/index.md
+    - John McCreary (b. 1710-1777): content/02-family-history-and-genealogy/john-mccreary-b1710-1777.md
+    - John McCreary (b. 1715-1812): content/02-family-history-and-genealogy/john-mccreary-b1715-1812.md
+    - Ancestors of George Boal McCreary: content/02-family-history-and-genealogy/ancestors-of-george-boal-mccreary.md
     - Timeline: content/03-timeline/index.md
     - Geography: content/04-geography/index.md
     - Education and Critical Thinking: content/05-education/index.md
@@ -50,7 +53,7 @@ nav:
       - Ulster Plantation Maps: prompts/ulster-plantation-map.md
       - Timeline Chapter Text: prompts/timeline-chapter-text.md
       - Chapter Content Generation: prompts/chapter-content.md
-      - Generating FAQ: prompts/faq.md
+      - Generating FAQ: prompts/faqs.md
       - Generating Quiz Questions: prompts/quiz.md
       - Personas: prompts/personas.md
       - README: prompts/readme.md
@@ -65,6 +68,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   extra_css:
     - styles/custom.css
   logo: img/logo.png
@@ -87,7 +92,12 @@ theme:
 plugins:
   - search
   - social
-  - social_override
+hooks:
+  - hooks/mkdocs_serve_warning.py
+exclude_docs: |
+  **/TODO.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
 markdown_extensions:
   - admonition
   - md_in_html

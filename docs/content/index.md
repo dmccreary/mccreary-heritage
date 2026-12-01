@@ -107,7 +107,7 @@ Academic resources for serious researchers and scholars. Includes comprehensive 
 ## Additional Resources
 
 - **[Glossary](../glossary.md)** - Definitions of specialized terms
-- **[FAQs](../faqs.md)** - Frequently asked questions
+- **[FAQs](../faq.md)** - Frequently asked questions
 - **[Interactive Simulations](../sims/index.md)** - Maps, timelines, and visualizations
 - **[Generating Interactive Historical Textbooks](../prompts/index.md)** - How this website was created with AI assistance
 

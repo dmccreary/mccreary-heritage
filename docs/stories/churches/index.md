@@ -1,9 +1,9 @@
 ---
 title: From Majestic Cathedrals to Moss Covered Ruins
 description: A story of how the churches of Scotland are crumbling
-image: /stories/churches/cover.jpg
-og:image: /stories/churches/cover.jpg
-twitter:image: /stories/churches/cover.jpg
+image: stories/churches/cover.jpg
+og:image: stories/churches/cover.jpg
+twitter:image: stories/churches/cover.jpg
 social:
    cards: false
 hide:
