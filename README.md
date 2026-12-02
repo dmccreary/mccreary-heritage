@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/MkDocs-1.6-blue.svg)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-9.5-blue.svg)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![Deployed on GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-brightgreen.svg)](https://dmccreary.github.io/mccreary-heitage/)
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](docs/license.md)
 
@@ -55,6 +56,7 @@ The site covers:
    conda create -n mkdocs python=3
    conda activate mkdocs
    pip install mkdocs "mkdocs-material[imaging]"
+   pip install zensical   # the new one
    ```
 
 ### Common Commands
@@ -62,11 +64,13 @@ The site covers:
 **Build the site locally**
 ```sh
 mkdocs build
+# or: zensical build -s
 ```
 
 **Run development server**
 ```sh
 mkdocs serve
+# or: zensical serve
 ```
 Then visit `http://localhost:8000` in your browser.
 
@@ -129,6 +133,7 @@ This site was built using the following excellent open source projects:
 ### Core Technologies
 - **[MkDocs](https://www.mkdocs.org/)** - Fast, simple static site generator for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Modern, feature-rich theme for MkDocs with extensive customization options
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 
 ### Python & Ecosystem
 - **[Python](https://www.python.org/)** - The programming language powering MkDocs
